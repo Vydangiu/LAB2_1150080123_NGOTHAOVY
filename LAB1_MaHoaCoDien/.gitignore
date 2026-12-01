@@ -1,0 +1,16 @@
+# NetBeans private settings
+nbproject/private/
+
+# Log files
+*.log
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Microsoft Word temporary files
+~$*.docx
+~$*.doc
+
+# Environment variables
+.env
